@@ -1,0 +1,1 @@
+This is a sub-repo of [chia-blockchain](https://github.com/Chia-Network/chia-blockchain). Please refer to the [wiki there](https://github.com/Chia-Network/chia-blockchain/wiki) instead.
